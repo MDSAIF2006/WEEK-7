@@ -1,0 +1,7 @@
+R=input(("Enter the elements:"))
+lst =list(map(int,R.split()))
+print(lst)
+L = max(lst)
+S = min(lst)
+print("Largest number:",L)
+print("Smallest number:",S)
